@@ -1,0 +1,32 @@
+{
+  "kitId": "mystery",
+  "title": "Room 00",
+  "locale": "en",
+  "seed": 1709,
+  "config": {
+    "reflectionsOnly": false,
+    "zoom": 2,
+    "memory": 2,
+    "timer": 0
+  },
+  "scripts": [
+    "src/kits/camera/component.js",
+    "src/kits/mystery/words.js",
+    "src/kits/mystery/game.js"
+  ],
+  "slots": [
+    "lobby",
+    "garden",
+    "ballroom",
+    "lift",
+    "guest",
+    "mira",
+    "bouquet",
+    "rings",
+    "key",
+    "bell",
+    "moth",
+    "cameraCase",
+    "fan"
+  ]
+}

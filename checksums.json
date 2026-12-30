@@ -1,0 +1,10 @@
+{
+  "src/kits/camera/component.js": "30438ab8fa07440026199ab6ae950ede0301ee51d79f776f93057210cdacf55c",
+  "src/kits/mystery/words.js": "ad0b5e89ec0793f5fc447b0a8f75c6e417b74aedb7c44b87143e08c1650331ce",
+  "src/kits/mystery/game.js": "1c3535ace8f865c7c14707df02406c2766feb057a4e9b135f9e7f3d111235161",
+  "game.json": "fe8c8f3b278a06f3a32386fb92b67d3a82673c0fc597b5c178ac106361cd6459",
+  "assemble.mjs": "4c8c56d3a49e5461648c83ca3bf6dce124ecc96688693ce3c1d3c2589270a6d5",
+  "art.mjs": "5cebd058e4ed34ca82fc3bac0bc62de9c825062732144f774ab07c09a8bd0b79",
+  "player.mjs": "a3fb0704ad39bbaf11c1ac6f4443676275f0cb18c2f4322e1aeeef149159bc64",
+  "README.md": "2597b68a8858fe9a92c11c07e81bff004c48a55565bde57f089ef51e2df44e10"
+}
