@@ -1,0 +1,54 @@
+{
+  "game": "mystery",
+  "study": "https://genflick.com/blog/research/room-00-mirror-photography-game",
+  "revision": "Room 00 · fifth portrait build",
+  "protocol": "For three photographs of the same reflected mark, measure x and y from the centre in units of half the square. Test the crop, the bouquet hazard and duplicates among the two preceding exposures. Each press spends one of 20 frames.",
+  "limits": "The sample starts after projection, with one candidate per photograph. It does not test reflection rays, competing subjects, expired exposures or saving. A burned frame spends film without crediting the mark.",
+  "observations": {
+    "capacity": 20,
+    "memory": 2,
+    "photos": [
+      {
+        "tick": 11,
+        "x": 0.0041007255754974235,
+        "y": 0.1893070792421963,
+        "mark": "mira",
+        "roses": true
+      },
+      {
+        "tick": 49,
+        "x": 0.008201451150994847,
+        "y": 0.3786141584843926,
+        "mark": "mira",
+        "roses": false
+      },
+      {
+        "tick": 73,
+        "x": 0.008201451150994847,
+        "y": 0.3786141584843926,
+        "mark": "mira",
+        "roses": false
+      }
+    ]
+  },
+  "expected": [
+    {
+      "tick": 11,
+      "radius": 0.189,
+      "outcome": "burn",
+      "remaining": 19
+    },
+    {
+      "tick": 49,
+      "radius": 0.379,
+      "outcome": "accepted",
+      "remaining": 18
+    },
+    {
+      "tick": 73,
+      "radius": 0.379,
+      "outcome": "repeat",
+      "remaining": 17
+    }
+  ]
+}
